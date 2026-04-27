@@ -1,0 +1,103 @@
+name: NeoUtilityPlus
+main: com.neoutility.core.NeoUtilityPlugin
+version: ${project.version}
+api-version: '1.21'
+author: NeoUtility
+description: Plugin all-in-one de utilidades inteligentes para servidores survival.
+softdepend:
+  - Vault
+commands:
+  util:
+    description: Abre o menu principal do NeoUtility+.
+    aliases: [utility, neoutil]
+  utiladmin:
+    description: Abre o painel administrativo do NeoUtility+.
+  homes:
+    description: Lista suas homes.
+  sethome:
+    description: Cria uma home.
+    usage: /sethome <nome>
+  home:
+    description: Teleporta para uma home.
+    usage: /home <nome>
+  delhome:
+    description: Remove uma home.
+    usage: /delhome <nome>
+  backpack:
+    description: Abre sua mochila virtual.
+    aliases: [mochila]
+  trash:
+    description: Abre a lixeira segura.
+    aliases: [lixeira]
+  sort:
+    description: Organiza seu inventario.
+    aliases: [organizar]
+  chestsort:
+    description: Organiza o bau que voce esta olhando.
+  sell:
+    description: Vende itens configurados.
+  bank:
+    description: Acessa o banco virtual.
+    aliases: [banco]
+  tpa:
+    description: Envia pedido de teleporte.
+  tpaccept:
+    description: Aceita pedido de teleporte.
+  tpdeny:
+    description: Recusa pedido de teleporte.
+  tpcancel:
+    description: Cancela seu pedido de teleporte.
+  toggle-tpa:
+    description: Ativa ou desativa pedidos de TPA.
+  warps:
+    description: Abre o menu de warps.
+  warp:
+    description: Teleporta para um warp.
+  setwarp:
+    description: Cria um warp.
+  delwarp:
+    description: Remove um warp.
+  profile:
+    description: Abre seu perfil.
+    aliases: [perfil]
+  settings:
+    description: Abre suas configuracoes pessoais.
+    aliases: [configs]
+  deathchest:
+    description: Mostra seu death chest ativo.
+  findbiome:
+    description: Localiza um bioma.
+    aliases: [biomefinder]
+permissions:
+  neoutility.use:
+    default: true
+  neoutility.home:
+    default: true
+  neoutility.home.2:
+    default: true
+  neoutility.backpack:
+    default: true
+  neoutility.sell:
+    default: true
+  neoutility.bank:
+    default: true
+  neoutility.tpa:
+    default: true
+  neoutility.trash:
+    default: true
+  neoutility.sort:
+    default: true
+  neoutility.deathchest:
+    default: true
+  neoutility.findbiome:
+    default: true
+  neoutility.admin:
+    default: op
+  neoutility.admin.reload:
+    default: op
+  neoutility.admin.backpack:
+    default: op
+  neoutility.admin.deathchest:
+    default: op
+  neoutility.admin.economy:
+    default: op

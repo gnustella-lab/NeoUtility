@@ -1,0 +1,110 @@
+general:
+  language: pt_BR
+  prefix: "&bNeoUtility &8»"
+  sounds: true
+  rare-drop-confirm-seconds: 3
+  combat-tag-seconds: 15
+
+homes:
+  enabled: true
+  default-limit: 2
+  teleport-delay: 5
+  teleport-cooldown: 30
+  cancel-on-move: true
+  rank-limits:
+    default: 2
+    vip: 5
+    premium: 10
+    staff: -1
+
+backpack:
+  enabled: true
+  default-size: 27
+  save-on-quit: true
+  block-in-combat: true
+  sizes:
+    neoutility.backpack.large: 54
+    neoutility.backpack.medium: 36
+    neoutility.backpack.small: 27
+
+trash:
+  enabled: true
+  confirm-button: true
+  undo-time: 300
+  protect-rare-items: true
+
+sort:
+  enabled: true
+  ignore-hotbar-by-default: true
+
+sell:
+  enabled: true
+  use-vault: true
+  default-multiplier: 1.0
+  rank-multipliers:
+    neoutility.sell.multiplier.premium: 1.5
+    neoutility.sell.multiplier.vip: 1.2
+  prices:
+    WHEAT: 2.0
+    SUGAR_CANE: 1.5
+    IRON_INGOT: 10.0
+    GOLD_INGOT: 15.0
+    DIAMOND: 80.0
+
+bank:
+  enabled: true
+  daily-interest: 0.01
+  withdraw-tax: 0.0
+  default-limit: 100000.0
+  rank-limits:
+    neoutility.bank.limit.premium: 1000000.0
+    neoutility.bank.limit.vip: 250000.0
+
+deathchest:
+  enabled: true
+  expire-time: 900
+  protect-from-others: true
+  show-hologram: true
+  teleport-cost: 100.0
+
+tpa:
+  enabled: true
+  request-timeout: 60
+  teleport-delay: 5
+  cooldown: 30
+  cancel-on-move: true
+
+biomefinder:
+  enabled: true
+  cost: 250.0
+  cooldown: 300
+  max-radius: 5000
+  step: 64
+  rare-biomes:
+    - CHERRY_GROVE
+    - MUSHROOM_FIELDS
+    - PALE_GARDEN
+
+warps:
+  enabled: true
+  default-cooldown: 10
+  default-cost: 0.0
+
+protected-items:
+  materials:
+    - NETHERITE_HELMET
+    - NETHERITE_CHESTPLATE
+    - NETHERITE_LEGGINGS
+    - NETHERITE_BOOTS
+    - NETHERITE_SWORD
+    - NETHERITE_PICKAXE
+    - NETHERITE_AXE
+    - NETHERITE_SHOVEL
+    - NETHERITE_HOE
+    - ELYTRA
+    - TOTEM_OF_UNDYING
+  material-contains:
+    - SHULKER_BOX
+  protect-enchanted: true
+  protect-renamed: true
+  protect-lore: true

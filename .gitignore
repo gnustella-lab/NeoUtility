@@ -1,0 +1,10 @@
+target/
+
+# IDE/editor metadata
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
